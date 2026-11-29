@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ValidSudoku",
+            "request": "launch",
+            "mainClass": "Matrix.Medium.ValidSudoku",
+            "projectName": "LeetCode_eb4d9012"
+        },
+        {
+            "type": "java",
             "name": "IsomorphicStrings",
             "request": "launch",
             "mainClass": "Hashmap.Easy.IsomorphicStrings",
