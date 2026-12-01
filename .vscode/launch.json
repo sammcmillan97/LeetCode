@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "SpiralMatrix",
+            "request": "launch",
+            "mainClass": "Matrix.Medium.SpiralMatrix",
+            "projectName": "LeetCode_7f1a99a7"
+        },
+        {
+            "type": "java",
             "name": "ValidSudoku",
             "request": "launch",
             "mainClass": "Matrix.Medium.ValidSudoku",
