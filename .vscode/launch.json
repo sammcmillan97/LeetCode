@@ -9,6 +9,13 @@
             "name": "SpiralMatrix",
             "request": "launch",
             "mainClass": "Matrix.Medium.SpiralMatrix",
+            "projectName": "LeetCode_eb4d9012"
+        },
+        {
+            "type": "java",
+            "name": "SpiralMatrix",
+            "request": "launch",
+            "mainClass": "Matrix.Medium.SpiralMatrix",
             "projectName": "LeetCode_7f1a99a7"
         },
         {

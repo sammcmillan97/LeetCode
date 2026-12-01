@@ -5,54 +5,50 @@ import java.util.List;
 
 public class SpiralMatrix {
     
+
     public List<Integer> spiralOrder(int[][] matrix) {
-        
+
         List<Integer> returnValues = new ArrayList<>();
-        int horizontalMovement = matrix[0].length - 1;
-        int verticalMovment = matrix.length - 1; 
 
-        int row = 0;
-        int column = 0;
+        int top = 0;
+        int bottom = matrix.length - 1;
+        int left = 0;
+        int right = matrix[0].length - 1;
 
-        int centrRow = matrix.length / 2;
-        int centreColumn = matrix[0].length / 2;
-        
-        while(row != centrRow && column != centreColumn) {
-            
-            //Right
-            while(column < horizontalMovement) {
-                returnValues.add(matrix[row][column]);
-                column++;
+        while (top <= bottom && left <= right) {
+
+            // Right
+            for (int column = left; column <= right; column++) {
+                returnValues.add(matrix[top][column]);
+            }
+            top++;
+
+            // Down
+            for (int row = top; row <= bottom; row++) {
+                returnValues.add(matrix[row][right]);
+            }
+            right--;
+
+            // Left
+            if (top <= bottom) {
+                for (int column = right; column >= left; column--) {
+                    returnValues.add(matrix[bottom][column]);
+                }
+                bottom--;
             }
 
-            //Down
-            while(row < verticalMovment) {
-                returnValues.add(matrix[row][column]);
-                row++;
+            // Up
+            if (left <= right) {
+                for (int row = bottom; row >= top; row--) {
+                    returnValues.add(matrix[row][left]);
+                }
+                left++;
             }
-
-            //Left
-            for(int i = horizontalMovement; i > 0; i--) {
-                returnValues.add(matrix[row][column]);
-                column--;
-            }
-
-            //Right
-            for(int i = verticalMovment; i > 0; i--) {
-                returnValues.add(matrix[row][column]);
-                row--;
-            }
-
-            row++;
-            column++;
-
-            horizontalMovement--;
-            verticalMovment--;
         }
 
         return returnValues;
-        
     }
+
 
     public static void main(String[] args) {
         int[][] matrix = {
